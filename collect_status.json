@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-30 03:40:06",
+  "updated": "2026-11-30 07:01:19",
   "system": {
     "connected": true,
     "trading": true,
     "live": true,
-    "pid": 11696,
+    "pid": 12800,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 15
   },
   "collections": [
     {
@@ -160,10 +160,10 @@
       "target": 2367,
       "first": "20250416",
       "last": "20261126",
-      "progress_pct": 100,
+      "progress_pct": null,
       "busy": false,
-      "state": "done",
-      "fmt": "",
+      "state": "idle",
+      "fmt": "최신 11-26 · 117행",
       "schedule": "장외 5분주기(09:00-15:30 제외)"
     },
     {
@@ -175,10 +175,10 @@
       "target": 2367,
       "first": "20250409",
       "last": "20261127",
-      "progress_pct": 100,
+      "progress_pct": null,
       "busy": false,
-      "state": "done",
-      "fmt": "",
+      "state": "idle",
+      "fmt": "최신 11-27 · 84,374행",
       "schedule": "장외 5분주기(09:00-15:30 제외)"
     },
     {
@@ -203,12 +203,12 @@
       "rows": 4406,
       "codes": 4406,
       "target": 2367,
-      "first": "2026-11-29",
-      "last": "2026-11-29",
+      "first": "2026-11-30",
+      "last": "2026-11-30",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 11-29 · 4,406행",
+      "fmt": "최신 11-30 · 4,406행",
       "schedule": "5분 자동(DART)"
     },
     {
