@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 07:01:19",
+  "updated": "2026-12-01 07:05:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 7564,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 15
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -89,15 +89,15 @@
       "table": "signal_log",
       "label": "세력신호",
       "tr": "파생",
-      "rows": 4280,
+      "rows": 4284,
       "codes": 1420,
       "target": 2369,
       "first": "2026-07-02",
-      "last": "2026-11-30",
+      "last": "2026-12-01",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 11-30 · 4,280행",
+      "fmt": "최신 12-01 · 4,284행",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -260,15 +260,15 @@
       "table": "stock_name",
       "label": "종목명",
       "tr": "마스터",
-      "rows": 4459,
-      "codes": 4459,
+      "rows": 4462,
+      "codes": 4462,
       "target": 2369,
       "first": "",
       "last": "",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "4,459행",
+      "fmt": "4,462행",
       "schedule": "자동(세력수집 시 갱신)"
     },
     {
