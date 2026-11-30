@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 09:40:05",
+  "updated": "2026-11-30 10:15:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 12800,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -185,8 +185,8 @@
       "table": "quant_universe",
       "label": "퀀트 유니버스",
       "tr": "opt10001",
-      "rows": 4406,
-      "codes": 4406,
+      "rows": 4407,
+      "codes": 4407,
       "target": 2367,
       "first": "2026-06-29",
       "last": "2026-11-30",
