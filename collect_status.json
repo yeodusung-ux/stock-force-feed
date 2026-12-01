@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 18:30:09",
+  "updated": "2026-12-01 18:35:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 7564,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 35
+    "heartbeat_age_sec": 23
   },
   "collections": [
     {
@@ -125,30 +125,30 @@
       "table": "news_volume",
       "label": "뉴스량",
       "tr": "뉴스크롤",
-      "rows": 19648,
-      "codes": 582,
+      "rows": 19740,
+      "codes": 583,
       "target": 2369,
       "first": "2025-02-03",
       "last": "2026-12-01",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-01 · 19,648행",
+      "fmt": "최신 12-01 · 19,740행",
       "schedule": ""
     },
     {
       "table": "dart_insider",
       "label": "내부자",
       "tr": "DART",
-      "rows": 41917,
-      "codes": 2087,
+      "rows": 41959,
+      "codes": 2088,
       "target": 2369,
       "first": "2024-07-05",
-      "last": "2026-11-30",
+      "last": "2026-12-01",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 11-30 · 41,917행",
+      "fmt": "최신 12-01 · 41,959행",
       "schedule": ""
     },
     {
