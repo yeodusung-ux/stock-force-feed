@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 19:00:05",
+  "updated": "2026-12-02 19:05:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 7640,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,473종목(최대 153일)",
+      "fmt": "미도달 2,471종목(최대 153일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2473,
+        "behind": 2471,
         "max_lag": 153,
         "latest": "2026-12-02",
         "total": 2485
@@ -230,11 +230,11 @@
       "table": "minute_ohlcv",
       "label": "분봉원본",
       "tr": "opt10080",
-      "rows": 15901550,
+      "rows": 15942281,
       "codes": 1368,
       "target": 2370,
       "first": "2025-08-01 09:00",
-      "last": "2026-12-02 18:57",
+      "last": "2026-12-02 19:03",
       "progress_pct": null,
       "busy": true,
       "state": "busy",
