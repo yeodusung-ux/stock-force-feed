@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 16:10:06",
+  "updated": "2026-12-02 16:15:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 7640,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 32
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -59,15 +59,15 @@
       "table": "daily_ohlcv",
       "label": "일봉",
       "tr": "opt10081",
-      "rows": 1267176,
+      "rows": 1267422,
       "codes": 2527,
       "target": 2370,
       "first": "2020-02-20",
       "last": "2026-12-02",
-      "progress_pct": 83,
+      "progress_pct": 95,
       "busy": true,
       "state": "busy",
-      "fmt": "1,968/2,370 (83%)",
+      "fmt": "2,249/2,370 (95%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
