@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 18:30:06",
+  "updated": "2026-12-02 18:35:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 7640,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 32
+    "heartbeat_age_sec": 24
   },
   "collections": [
     {
@@ -74,7 +74,7 @@
       "table": "match",
       "label": "매칭",
       "tr": "파생",
-      "rows": 107132,
+      "rows": 107476,
       "codes": 2520,
       "target": 2370,
       "first": "2026-04-15",
@@ -82,7 +82,7 @@
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-02 · 107,132행",
+      "fmt": "최신 12-02 · 107,476행",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -125,30 +125,30 @@
       "table": "news_volume",
       "label": "뉴스량",
       "tr": "뉴스크롤",
-      "rows": 19740,
-      "codes": 583,
+      "rows": 19840,
+      "codes": 585,
       "target": 2370,
       "first": "2025-02-03",
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-01 · 19,740행",
+      "fmt": "최신 12-02 · 19,840행",
       "schedule": ""
     },
     {
       "table": "dart_insider",
       "label": "내부자",
       "tr": "DART",
-      "rows": 41964,
-      "codes": 2088,
+      "rows": 41977,
+      "codes": 2089,
       "target": 2370,
       "first": "2024-07-05",
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-01 · 41,964행",
+      "fmt": "최신 12-02 · 41,977행",
       "schedule": ""
     },
     {
