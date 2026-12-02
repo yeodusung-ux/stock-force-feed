@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 07:01:19",
+  "updated": "2026-12-03 07:05:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 6864,
     "watchdog_enabled": true,
     "restarts_today": 2,
-    "heartbeat_age_sec": 15
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -89,15 +89,15 @@
       "table": "signal_log",
       "label": "세력신호",
       "tr": "파생",
-      "rows": 4291,
-      "codes": 1420,
+      "rows": 4300,
+      "codes": 1421,
       "target": 0,
       "first": "2026-07-02",
-      "last": "2026-12-02",
+      "last": "2026-12-03",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-02 · 4,291행",
+      "fmt": "최신 12-03 · 4,300행",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -112,8 +112,14 @@
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "2,485종목",
-      "schedule": "상시(장외 이어받기)"
+      "fmt": "2,485종목 · 미도달 2,038종목(최대 153일)",
+      "schedule": "상시(장외 이어받기)",
+      "lag": {
+        "behind": 2038,
+        "max_lag": 153,
+        "latest": "2026-12-02",
+        "total": 2485
+      }
     },
     {
       "table": "news_volume",
