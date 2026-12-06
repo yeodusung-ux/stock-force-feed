@@ -1,6 +1,6 @@
 {
- "ts": 1796568803,
- "ts_str": "2026-12-06 23:53:23",
+ "ts": 1796569411,
+ "ts_str": "2026-12-07 00:03:31",
  "kiwoom_alive": true,
  "kiwoom_connected": true,
  "trading": true,
@@ -16,15 +16,15 @@
  "programs": {
   "main": {
    "alive": true,
-   "age": 12
+   "age": 17
   },
   "strategy": {
    "alive": true,
-   "age": 10
+   "age": 18
   },
   "analyzer": {
    "alive": true,
-   "age": 13
+   "age": 21
   },
   "watchdog": {
    "alive": true,
@@ -35,5 +35,5 @@
  "last_restart_result": "relaunch 노후(age=270s>240) @17:47",
  "restart_capped": false,
  "task_ok": true,
- "push_fail_streak": 0
+ "push_fail_streak": 1
 }
