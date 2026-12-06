@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 00:07:45",
+  "updated": "2026-12-07 00:12:46",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,18 +7,18 @@
     "pid": 24236,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 33
+    "heartbeat_age_sec": 32
   },
   "collections": [
     {
       "table": "flow_investor",
       "label": "투자자",
       "tr": "opt10059",
-      "rows": 30994028,
+      "rows": 30995614,
       "codes": 2608,
       "target": 2364,
       "first": "2022-09-07",
-      "last": "2026-12-02",
+      "last": "2026-12-04",
       "progress_pct": 100,
       "busy": false,
       "state": "done",
@@ -36,8 +36,8 @@
       "last": "2026-12-02",
       "progress_pct": 100,
       "busy": false,
-      "state": "done",
-      "fmt": "2,561/2,364 (100%)",
+      "state": "idle",
+      "fmt": "2,561/2,364 (100%) · 최신 12-02 · 2일 지연",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -52,7 +52,7 @@
       "progress_pct": 100,
       "busy": false,
       "state": "idle",
-      "fmt": "2,561/2,364 (100%) · 최신 12-01 · 1일 지연",
+      "fmt": "2,561/2,364 (100%) · 최신 12-01 · 3일 지연",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -66,8 +66,8 @@
       "last": "2026-12-02",
       "progress_pct": 100,
       "busy": false,
-      "state": "done",
-      "fmt": "2,527/2,364 (100%)",
+      "state": "idle",
+      "fmt": "2,527/2,364 (100%) · 최신 12-02 · 2일 지연",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 112252643,
+      "rows": 112254171,
       "codes": 2485,
       "target": 2364,
       "first": "2023-03-24",
@@ -175,9 +175,9 @@
       "target": 2364,
       "first": "20250409",
       "last": "20261202",
-      "progress_pct": 0,
-      "busy": true,
-      "state": "busy",
+      "progress_pct": 100,
+      "busy": false,
+      "state": "done",
       "fmt": "",
       "schedule": "장외 5분주기(09:00-15:30 제외)"
     },
