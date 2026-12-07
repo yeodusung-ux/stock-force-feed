@@ -1,6 +1,6 @@
 {
- "ts": 1796603819,
- "ts_str": "2026-12-07 09:36:59",
+ "ts": 1796604121,
+ "ts_str": "2026-12-07 09:42:01",
  "kiwoom_alive": true,
  "kiwoom_connected": true,
  "trading": true,
@@ -16,26 +16,26 @@
  "programs": {
   "main": {
    "alive": true,
-   "age": 25
+   "age": 27
   },
   "strategy": {
    "alive": true,
-   "age": 16
+   "age": 18
   },
   "analyzer": {
    "alive": true,
-   "age": 19
+   "age": 21
   },
   "watchdog": {
    "alive": true,
-   "age": 0
+   "age": 1
   }
  },
  "alert": {
   "kind": "buy_blocked",
   "since_ts": 1796594460,
-  "minutes": 155,
-  "msg": "장중 신규매수 차단 155분 — 계좌 조회가 불완전하다(부팅 직후(계좌 미확인)). 보유 종목의 손절·트레일링은 정상 동작 중"
+  "minutes": 161,
+  "msg": "장중 신규매수 차단 161분 — 계좌 조회가 불완전하다(부팅 직후(계좌 미확인)). 보유 종목의 손절·트레일링은 정상 동작 중"
  },
  "last_restart_result": "relaunch 노후(age=270s>240) @17:47",
  "restart_capped": false,
