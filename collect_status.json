@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 16:57:32",
+  "updated": "2026-12-08 17:02:37",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 8556,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 36
   },
   "collections": [
     {
@@ -34,25 +34,25 @@
       "target": 2367,
       "first": "2026-06-24",
       "last": "2026-12-02",
-      "progress_pct": 100,
+      "progress_pct": 0,
       "busy": true,
-      "state": "idle",
-      "fmt": "2,561/2,367 (100%) · 최신 12-02 · 6일 지연",
+      "state": "busy",
+      "fmt": "0/2,367 (0%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
       "table": "flow_credit",
       "label": "신용",
       "tr": "opt10013",
-      "rows": 519546,
+      "rows": 520637,
       "codes": 2561,
       "target": 2367,
       "first": "2026-01-26",
       "last": "2026-12-07",
-      "progress_pct": 89,
+      "progress_pct": 100,
       "busy": true,
-      "state": "busy",
-      "fmt": "2,112/2,367 (89%)",
+      "state": "done",
+      "fmt": "오늘완료",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
