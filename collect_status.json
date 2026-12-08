@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 00:12:31",
+  "updated": "2026-12-09 00:17:32",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 8556,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 112422082,
+      "rows": 112423210,
       "codes": 2485,
       "target": 2367,
       "first": "2023-03-24",
@@ -215,15 +215,15 @@
       "table": "late_rise",
       "label": "후반급등",
       "tr": "opt10080",
-      "rows": 22617,
-      "codes": 2388,
+      "rows": 22963,
+      "codes": 2391,
       "target": 6066,
       "first": "20260630",
       "last": "20261208",
       "progress_pct": 100,
       "busy": true,
       "state": "busy",
-      "fmt": "22,617/6,066 (100%) · 2,388종목",
+      "fmt": "22,963/6,066 (100%) · 2,391종목",
       "schedule": "저녁 자동 + 장중 15:00 1회"
     },
     {
