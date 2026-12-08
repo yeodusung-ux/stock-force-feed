@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 15:02:31",
+  "updated": "2026-12-08 15:07:32",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 8556,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -221,8 +221,8 @@
       "first": "20260630",
       "last": "20261202",
       "progress_pct": 100,
-      "busy": true,
-      "state": "busy",
+      "busy": false,
+      "state": "done",
       "fmt": "22,345/5,794 (100%) · 2,376종목",
       "schedule": "저녁 자동 + 장중 15:00 1회"
     },
