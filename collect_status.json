@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 10:42:31",
+  "updated": "2026-12-08 10:47:32",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 8556,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -104,11 +104,11 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 112287163,
+      "rows": 112288888,
       "codes": 2485,
       "target": 2367,
       "first": "2023-03-24",
-      "last": "2026-12-04",
+      "last": "2026-12-07",
       "progress_pct": null,
       "busy": true,
       "state": "busy",
