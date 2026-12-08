@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 00:17:32",
+  "updated": "2026-12-09 00:22:31",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 8556,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -109,7 +109,7 @@
       "target": 2367,
       "first": "2023-03-24",
       "last": "2026-12-08",
-      "progress_pct": 100,
+      "progress_pct": null,
       "busy": true,
       "state": "busy",
       "fmt": "미도달 2,150종목(최대 159일)",
@@ -215,15 +215,15 @@
       "table": "late_rise",
       "label": "후반급등",
       "tr": "opt10080",
-      "rows": 22963,
-      "codes": 2391,
+      "rows": 23064,
+      "codes": 2394,
       "target": 6066,
       "first": "20260630",
       "last": "20261208",
       "progress_pct": 100,
-      "busy": true,
-      "state": "busy",
-      "fmt": "22,963/6,066 (100%) · 2,391종목",
+      "busy": false,
+      "state": "done",
+      "fmt": "23,064/6,066 (100%) · 2,394종목",
       "schedule": "저녁 자동 + 장중 15:00 1회"
     },
     {
