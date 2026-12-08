@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 00:07:32",
+  "updated": "2026-12-09 00:12:31",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 8556,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -170,14 +170,14 @@
       "table": "closebet_pool",
       "label": "종가베팅풀",
       "tr": "일봉유도/CSV",
-      "rows": 85053,
-      "codes": 3223,
+      "rows": 85927,
+      "codes": 3225,
       "target": 2367,
       "first": "20250409",
       "last": "20261208",
       "progress_pct": 100,
-      "busy": true,
-      "state": "busy",
+      "busy": false,
+      "state": "done",
       "fmt": "",
       "schedule": "장외 5분주기(09:00-15:30 제외)"
     },
@@ -215,15 +215,15 @@
       "table": "late_rise",
       "label": "후반급등",
       "tr": "opt10080",
-      "rows": 22376,
-      "codes": 2381,
-      "target": 5200,
+      "rows": 22617,
+      "codes": 2388,
+      "target": 6066,
       "first": "20260630",
       "last": "20261208",
       "progress_pct": 100,
-      "busy": false,
-      "state": "done",
-      "fmt": "22,376/5,200 (100%) · 2,381종목",
+      "busy": true,
+      "state": "busy",
+      "fmt": "22,617/6,066 (100%) · 2,388종목",
       "schedule": "저녁 자동 + 장중 15:00 1회"
     },
     {
