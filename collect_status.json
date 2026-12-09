@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 18:50:07",
+  "updated": "2026-12-09 18:55:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 11188,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 32
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -230,11 +230,11 @@
       "table": "minute_ohlcv",
       "label": "분봉원본",
       "tr": "opt10080",
-      "rows": 16809940,
+      "rows": 16846321,
       "codes": 1376,
       "target": 2367,
       "first": "2025-08-01 09:00",
-      "last": "2026-12-09 18:48",
+      "last": "2026-12-09 18:51",
       "progress_pct": null,
       "busy": true,
       "state": "busy",
