@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 18:40:06",
+  "updated": "2026-12-09 18:45:07",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 11188,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 29
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,478종목(최대 160일)",
+      "fmt": "미도달 2,475종목(최대 160일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2478,
+        "behind": 2475,
         "max_lag": 160,
         "latest": "2026-12-09",
         "total": 2485
@@ -230,15 +230,15 @@
       "table": "minute_ohlcv",
       "label": "분봉원본",
       "tr": "opt10080",
-      "rows": 16743529,
+      "rows": 16755802,
       "codes": 1375,
       "target": 2367,
       "first": "2025-08-01 09:00",
-      "last": "2026-12-02 19:57",
+      "last": "2026-12-09 18:42",
       "progress_pct": null,
-      "busy": false,
-      "state": "idle",
-      "fmt": "최신 12-02 · 16,743,529행",
+      "busy": true,
+      "state": "busy",
+      "fmt": "",
       "schedule": "저녁 자동(이어받기·주1회)+원격"
     },
     {
