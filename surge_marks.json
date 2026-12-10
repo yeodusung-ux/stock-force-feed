@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 09:50",
+  "updated": "2026-12-10 15:30",
   "count": 2366,
   "marks": {
     "026910": [
@@ -25950,13 +25950,14 @@
       {
         "entry": "2026-12-10",
         "entry_price": 5250,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-10",
+        "exit_price": 5260,
+        "ret": 0.19,
+        "reason": "eod",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:27:28"
+        "entry_time": "09:27:28",
+        "exit_time": "15:25:06"
       }
     ]
   }
