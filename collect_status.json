@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 17:55:05",
+  "updated": "2026-12-10 18:00:07",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,22 +7,22 @@
     "pid": 18604,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 29
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
       "table": "flow_investor",
       "label": "투자자",
       "tr": "opt10059",
-      "rows": 31150730,
+      "rows": 31159479,
       "codes": 2608,
       "target": 2366,
       "first": "2022-09-07",
       "last": "2026-12-10",
-      "progress_pct": 20,
+      "progress_pct": 32,
       "busy": true,
       "state": "busy",
-      "fmt": "462/2,366 (20%)",
+      "fmt": "762/2,366 (32%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 112782469,
+      "rows": 112782487,
       "codes": 2485,
       "target": 2366,
       "first": "2023-03-24",
