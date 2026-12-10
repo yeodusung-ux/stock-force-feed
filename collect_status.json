@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 16:55:06",
+  "updated": "2026-12-10 17:00:07",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 18604,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -44,15 +44,15 @@
       "table": "flow_credit",
       "label": "신용",
       "tr": "opt10013",
-      "rows": 525187,
+      "rows": 525445,
       "codes": 2561,
       "target": 2366,
       "first": "2026-01-26",
       "last": "2026-12-09",
-      "progress_pct": 87,
+      "progress_pct": 98,
       "busy": true,
       "state": "busy",
-      "fmt": "2,047/2,366 (87%)",
+      "fmt": "2,330/2,366 (98%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
