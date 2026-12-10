@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 00:20:07",
+  "updated": "2026-12-11 00:25:06",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 18604,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -109,13 +109,13 @@
       "target": 2366,
       "first": "2023-03-24",
       "last": "2026-12-10",
-      "progress_pct": null,
-      "busy": true,
-      "state": "busy",
-      "fmt": "미도달 2,166종목(최대 161일)",
+      "progress_pct": 100,
+      "busy": false,
+      "state": "done",
+      "fmt": "2,485/2,366 (100%) · 미도달 2,156종목(최대 161일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2166,
+        "behind": 2156,
         "max_lag": 161,
         "latest": "2026-12-10",
         "total": 2485
