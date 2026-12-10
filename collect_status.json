@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 18:35:06",
+  "updated": "2026-12-10 18:40:07",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 18604,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -245,15 +245,15 @@
       "table": "analyst_report",
       "label": "리포트",
       "tr": "웹크롤",
-      "rows": 3821,
-      "codes": 820,
+      "rows": 3841,
+      "codes": 832,
       "target": 2366,
       "first": "2026-08-03",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-09 · 3,821행",
+      "fmt": "최신 12-10 · 3,841행",
       "schedule": ""
     },
     {
@@ -320,15 +320,15 @@
       "table": "dart_event",
       "label": "공시이벤트",
       "tr": "DART",
-      "rows": 3111,
-      "codes": 993,
+      "rows": 3165,
+      "codes": 1003,
       "target": 2366,
       "first": "2026-08-24",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-09 · 3,111행",
+      "fmt": "최신 12-10 · 3,165행",
       "schedule": ""
     }
   ]
