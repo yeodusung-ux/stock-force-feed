@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 10:32",
+  "updated": "2026-12-11 10:34",
   "holdings": [
     {
       "code": "000270",
@@ -452,6 +452,24 @@
   "accounts": {
     "5101152910": [
       {
+        "code": "000270",
+        "name": "기아",
+        "shares": 2,
+        "avgPrice": 97600,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 6800
+      },
+      {
+        "code": "001720",
+        "name": "신영증권",
+        "shares": 1,
+        "avgPrice": 138500,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 5000
+      },
+      {
         "code": "002900",
         "name": "TYM",
         "shares": 27,
@@ -470,6 +488,33 @@
         "dps": 750
       },
       {
+        "code": "003690",
+        "name": "코리안리",
+        "shares": 16,
+        "avgPrice": 12260,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 570
+      },
+      {
+        "code": "005830",
+        "name": "DB손해보험",
+        "shares": 1,
+        "avgPrice": 168300,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 7600
+      },
+      {
+        "code": "005940",
+        "name": "NH투자증권",
+        "shares": 7,
+        "avgPrice": 25600,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1300
+      },
+      {
         "code": "008040",
         "name": "사조동아원",
         "shares": 31,
@@ -477,6 +522,51 @@
         "buyLevel": 1,
         "maxLevel": 10,
         "dps": 20
+      },
+      {
+        "code": "016360",
+        "name": "삼성증권",
+        "shares": 2,
+        "avgPrice": 81000,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 4000
+      },
+      {
+        "code": "017800",
+        "name": "현대엘리베이터",
+        "shares": 2,
+        "avgPrice": 71700,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 14010
+      },
+      {
+        "code": "024110",
+        "name": "기업은행",
+        "shares": 10,
+        "avgPrice": 18930,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1048
+      },
+      {
+        "code": "029780",
+        "name": "삼성카드",
+        "shares": 4,
+        "avgPrice": 42000,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 2800
+      },
+      {
+        "code": "030000",
+        "name": "제일기획",
+        "shares": 10,
+        "avgPrice": 19200,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1230
       },
       {
         "code": "030190",
@@ -488,6 +578,15 @@
         "dps": 510
       },
       {
+        "code": "030200",
+        "name": "KT",
+        "shares": 4,
+        "avgPrice": 45200,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 2400
+      },
+      {
         "code": "032640",
         "name": "LG유플러스",
         "shares": 11,
@@ -497,6 +596,60 @@
         "dps": 660
       },
       {
+        "code": "033780",
+        "name": "KT&G",
+        "shares": 1,
+        "avgPrice": 167800,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 6000
+      },
+      {
+        "code": "035250",
+        "name": "강원랜드",
+        "shares": 14,
+        "avgPrice": 13770,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 950
+      },
+      {
+        "code": "078930",
+        "name": "GS",
+        "shares": 2,
+        "avgPrice": 86600,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 3000
+      },
+      {
+        "code": "086790",
+        "name": "하나금융지주",
+        "shares": 1,
+        "avgPrice": 117200,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 4105
+      },
+      {
+        "code": "138930",
+        "name": "BNK금융지주",
+        "shares": 15,
+        "avgPrice": 13243,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 735
+      },
+      {
+        "code": "139130",
+        "name": "iM금융지주",
+        "shares": 12,
+        "avgPrice": 15880,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 700
+      },
+      {
         "code": "175330",
         "name": "JB금융지주",
         "shares": 8,
@@ -504,6 +657,15 @@
         "buyLevel": 1,
         "maxLevel": 10,
         "dps": 1140
+      },
+      {
+        "code": "316140",
+        "name": "우리금융지주",
+        "shares": 6,
+        "avgPrice": 31650,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1360
       }
     ],
     "5931460210": [],
