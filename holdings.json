@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 09:55",
+  "updated": "2026-12-11 10:00",
   "holdings": [
     {
       "code": "000270",
@@ -405,14 +405,16 @@
     {
       "code": "123890",
       "name": "한국자산신탁",
-      "shares": 77,
-      "avgPrice": 2600,
-      "buyLevel": 1,
+      "shares": 200,
+      "avgPrice": 2304,
+      "buyLevel": 2,
       "maxLevel": 7,
       "dps": 150,
       "plan": {
-        "water": 2210,
-        "waterQty": 90
+        "water": 1958,
+        "waterQty": 235,
+        "trailArm": 2765,
+        "trailQty": 91
       }
     },
     {
