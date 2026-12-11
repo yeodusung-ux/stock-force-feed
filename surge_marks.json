@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 09:40",
-  "count": 2367,
+  "updated": "2026-12-11 09:50",
+  "count": 2368,
   "marks": {
     "026910": [
       {
@@ -13746,6 +13746,17 @@
         "reason": "init_stop",
         "origin": "sim",
         "strategy": "장중"
+      },
+      {
+        "entry": "2026-12-11",
+        "entry_price": 1924,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:45:28"
       }
     ],
     "060230": [
@@ -25964,13 +25975,14 @@
       {
         "entry": "2026-12-11",
         "entry_price": 12390,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-11",
+        "exit_price": 11770,
+        "ret": -5.0,
+        "reason": "init_stop",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:36:24"
+        "entry_time": "09:36:24",
+        "exit_time": "09:42:17"
       }
     ]
   }
