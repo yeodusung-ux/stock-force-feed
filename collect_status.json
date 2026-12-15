@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 18:35:07",
+  "updated": "2026-12-15 18:40:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,478종목(최대 166일)",
+      "fmt": "미도달 2,476종목(최대 166일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2478,
+        "behind": 2476,
         "max_lag": 166,
         "latest": "2026-12-15",
         "total": 2485
@@ -140,15 +140,15 @@
       "table": "dart_insider",
       "label": "내부자",
       "tr": "DART",
-      "rows": 42127,
+      "rows": 42135,
       "codes": 2090,
       "target": 2364,
       "first": "2024-07-05",
-      "last": "2026-12-14",
+      "last": "2026-12-15",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-14 · 42,127행",
+      "fmt": "최신 12-15 · 42,135행",
       "schedule": ""
     },
     {
@@ -245,15 +245,15 @@
       "table": "analyst_report",
       "label": "리포트",
       "tr": "웹크롤",
-      "rows": 3884,
-      "codes": 855,
+      "rows": 3905,
+      "codes": 865,
       "target": 2364,
       "first": "2026-08-03",
-      "last": "2026-12-14",
+      "last": "2026-12-15",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-14 · 3,884행",
+      "fmt": "최신 12-15 · 3,905행",
       "schedule": ""
     },
     {
@@ -320,15 +320,15 @@
       "table": "dart_event",
       "label": "공시이벤트",
       "tr": "DART",
-      "rows": 3248,
-      "codes": 1021,
+      "rows": 3296,
+      "codes": 1030,
       "target": 2364,
       "first": "2026-08-24",
-      "last": "2026-12-14",
+      "last": "2026-12-15",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-14 · 3,248행",
+      "fmt": "최신 12-15 · 3,296행",
       "schedule": ""
     }
   ]
