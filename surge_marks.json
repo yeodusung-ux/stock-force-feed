@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 09:20",
-  "count": 2374,
+  "updated": "2026-12-16 09:30",
+  "count": 2376,
   "marks": {
     "026910": [
       {
@@ -2236,6 +2236,17 @@
         "reason": "init_stop",
         "origin": "sim",
         "strategy": "장중"
+      },
+      {
+        "entry": "2026-12-16",
+        "entry_price": 3025,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:27:27"
       }
     ],
     "0017J0": [
@@ -26044,7 +26055,7 @@
         "exit_price": 0,
         "ret": null,
         "reason": "",
-        "origin": "",
+        "origin": "paper",
         "strategy": "장중",
         "entry_time": "09:18:29"
       }
@@ -26057,9 +26068,22 @@
         "exit_price": 0,
         "ret": null,
         "reason": "",
-        "origin": "",
+        "origin": "paper",
         "strategy": "장중",
         "entry_time": "09:18:30"
+      }
+    ],
+    "054450": [
+      {
+        "entry": "2026-12-16",
+        "entry_price": 8830,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:27:28"
       }
     ]
   }
