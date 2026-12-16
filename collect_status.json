@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 07:55:04",
+  "updated": "2026-12-17 08:05:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 113457516,
+      "rows": 113459328,
       "codes": 2485,
       "target": 2363,
       "first": "2023-03-24",
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,005종목(최대 167일)",
+      "fmt": "미도달 1,995종목(최대 167일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2005,
+        "behind": 1995,
         "max_lag": 167,
         "latest": "2026-12-16",
         "total": 2485
