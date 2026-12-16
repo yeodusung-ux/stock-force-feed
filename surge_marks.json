@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 10:20",
+  "updated": "2026-12-16 11:10",
   "count": 2379,
   "marks": {
     "026910": [
@@ -26103,26 +26103,28 @@
       {
         "entry": "2026-12-16",
         "entry_price": 8830,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-16",
+        "exit_price": 9160,
+        "ret": 3.74,
+        "reason": "giveback",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:27:28"
+        "entry_time": "09:27:28",
+        "exit_time": "11:07:48"
       }
     ],
     "032620": [
       {
         "entry": "2026-12-16",
         "entry_price": 3565,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-16",
+        "exit_price": 3680,
+        "ret": 3.23,
+        "reason": "giveback",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:36:25"
+        "entry_time": "09:36:25",
+        "exit_time": "11:03:49"
       }
     ]
   }
