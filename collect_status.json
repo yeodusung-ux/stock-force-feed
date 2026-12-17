@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 18:00:05",
+  "updated": "2026-12-17 18:05:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -14,15 +14,15 @@
       "table": "flow_investor",
       "label": "투자자",
       "tr": "opt10059",
-      "rows": 31306899,
+      "rows": 31316766,
       "codes": 2609,
       "target": 2363,
       "first": "2022-09-07",
       "last": "2026-12-17",
-      "progress_pct": 32,
+      "progress_pct": 43,
       "busy": true,
       "state": "busy",
-      "fmt": "752/2,363 (32%)",
+      "fmt": "1,024/2,363 (43%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 113491152,
+      "rows": 113491156,
       "codes": 2485,
       "target": 2363,
       "first": "2023-03-24",
