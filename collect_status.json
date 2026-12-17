@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 18:35:04",
+  "updated": "2026-12-17 18:40:24",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 6592,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 48
   },
   "collections": [
     {
@@ -140,15 +140,15 @@
       "table": "dart_insider",
       "label": "내부자",
       "tr": "DART",
-      "rows": 42151,
+      "rows": 42185,
       "codes": 2090,
       "target": 2363,
       "first": "2024-07-05",
-      "last": "2026-12-16",
+      "last": "2026-12-17",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-16 · 42,151행",
+      "fmt": "최신 12-17 · 42,185행",
       "schedule": ""
     },
     {
