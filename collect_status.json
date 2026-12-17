@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 02:40:05",
+  "updated": "2026-12-18 02:45:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 6592,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -104,15 +104,15 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 113567270,
+      "rows": 113569676,
       "codes": 2485,
       "target": 2363,
       "first": "2023-03-24",
       "last": "2026-12-17",
-      "progress_pct": 100,
-      "busy": false,
-      "state": "done",
-      "fmt": "2,485/2,363 (100%) · 미도달 2,013종목(최대 168일)",
+      "progress_pct": null,
+      "busy": true,
+      "state": "busy",
+      "fmt": "미도달 2,013종목(최대 168일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
         "behind": 2013,
