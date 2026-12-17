@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 09:50",
-  "count": 2382,
+  "updated": "2026-12-17 10:00",
+  "count": 2383,
   "marks": {
     "026910": [
       {
@@ -24525,6 +24525,17 @@
         "reason": "init_stop",
         "origin": "sim",
         "strategy": "장중"
+      },
+      {
+        "entry": "2026-12-17",
+        "entry_price": 7500,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:54:29"
       }
     ],
     "001820": [
