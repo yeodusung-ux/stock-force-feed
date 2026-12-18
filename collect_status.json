@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 19:15:04",
+  "updated": "2026-12-18 19:20:08",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 17316,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 34
   },
   "collections": [
     {
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,452종목(최대 169일)",
+      "fmt": "미도달 2,442종목(최대 169일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2452,
+        "behind": 2442,
         "max_lag": 169,
         "latest": "2026-12-18",
         "total": 2485
@@ -200,15 +200,15 @@
       "table": "dart_dividend",
       "label": "배당",
       "tr": "DART",
-      "rows": 4408,
-      "codes": 4408,
+      "rows": 4409,
+      "codes": 4409,
       "target": 2364,
       "first": "2026-12-18",
       "last": "2026-12-18",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-18 · 4,408행",
+      "fmt": "최신 12-18 · 4,409행",
       "schedule": "5분 자동(DART)"
     },
     {
