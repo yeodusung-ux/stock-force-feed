@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 15:40:06",
+  "updated": "2026-12-18 15:45:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 17316,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 32
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -59,15 +59,15 @@
       "table": "daily_ohlcv",
       "label": "일봉",
       "tr": "opt10081",
-      "rows": 1294574,
+      "rows": 1294889,
       "codes": 2529,
       "target": 2364,
       "first": "2020-02-20",
       "last": "2026-12-18",
-      "progress_pct": 11,
+      "progress_pct": 24,
       "busy": true,
       "state": "busy",
-      "fmt": "270/2,364 (11%)",
+      "fmt": "557/2,364 (24%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,484종목(최대 169일)",
+      "fmt": "미도달 2,479종목(최대 169일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2484,
+        "behind": 2479,
         "max_lag": 169,
         "latest": "2026-12-18",
         "total": 2485
