@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 09:50",
+  "updated": "2026-12-18 10:40",
   "count": 2384,
   "marks": {
     "026910": [
@@ -26182,13 +26182,14 @@
       {
         "entry": "2026-12-18",
         "entry_price": 40900,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-18",
+        "exit_price": 38850,
+        "ret": -5.01,
+        "reason": "init_stop",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:45:27"
+        "entry_time": "09:45:27",
+        "exit_time": "10:32:03"
       }
     ]
   }
