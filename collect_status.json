@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 01:25:06",
+  "updated": "2026-12-20 01:30:07",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 8376,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -203,12 +203,12 @@
       "rows": 4409,
       "codes": 4409,
       "target": 2363,
-      "first": "2026-12-19",
-      "last": "2026-12-19",
+      "first": "2026-12-20",
+      "last": "2026-12-20",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-19 · 4,409행",
+      "fmt": "최신 12-20 · 4,409행",
       "schedule": "5분 자동(DART)"
     },
     {
