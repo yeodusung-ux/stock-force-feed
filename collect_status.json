@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21 03:35:04",
+  "updated": "2026-12-21 07:01:19",
   "system": {
     "connected": true,
     "trading": true,
     "live": true,
-    "pid": 9684,
+    "pid": 3628,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 15
   },
   "collections": [
     {
@@ -160,10 +160,10 @@
       "target": 2363,
       "first": "20250416",
       "last": "20261216",
-      "progress_pct": 100,
+      "progress_pct": null,
       "busy": false,
-      "state": "done",
-      "fmt": "",
+      "state": "idle",
+      "fmt": "최신 12-16 · 120행",
       "schedule": "장외 5분주기(09:00-15:30 제외)"
     },
     {
@@ -175,10 +175,10 @@
       "target": 2363,
       "first": "20250409",
       "last": "20261218",
-      "progress_pct": 100,
+      "progress_pct": null,
       "busy": false,
-      "state": "done",
-      "fmt": "",
+      "state": "idle",
+      "fmt": "최신 12-18 · 87,197행",
       "schedule": "장외 5분주기(09:00-15:30 제외)"
     },
     {
