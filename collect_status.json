@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 09:00:06",
+  "updated": "2026-12-21 09:35:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 3628,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 32
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -189,7 +189,7 @@
       "codes": 4409,
       "target": 2363,
       "first": "2026-06-29",
-      "last": "2026-12-18",
+      "last": "2026-12-21",
       "progress_pct": null,
       "busy": true,
       "state": "busy",
