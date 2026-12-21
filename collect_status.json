@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 18:35:04",
+  "updated": "2026-12-21 18:40:07",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,14 +7,14 @@
     "pid": 3628,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 33
   },
   "collections": [
     {
       "table": "flow_investor",
       "label": "투자자",
       "tr": "opt10059",
-      "rows": 31392608,
+      "rows": 31399407,
       "codes": 2611,
       "target": 2363,
       "first": "2022-09-07",
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 113879253,
+      "rows": 113879444,
       "codes": 2486,
       "target": 2363,
       "first": "2023-03-24",
@@ -140,15 +140,15 @@
       "table": "dart_insider",
       "label": "내부자",
       "tr": "DART",
-      "rows": 42202,
-      "codes": 2090,
+      "rows": 42229,
+      "codes": 2091,
       "target": 2363,
       "first": "2024-07-05",
       "last": "2026-12-18",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-18 · 42,202행",
+      "fmt": "최신 12-18 · 42,229행",
       "schedule": ""
     },
     {
@@ -245,15 +245,15 @@
       "table": "analyst_report",
       "label": "리포트",
       "tr": "웹크롤",
-      "rows": 3975,
-      "codes": 896,
+      "rows": 3986,
+      "codes": 897,
       "target": 2363,
       "first": "2026-08-03",
-      "last": "2026-12-18",
+      "last": "2026-12-21",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-18 · 3,975행",
+      "fmt": "최신 12-21 · 3,986행",
       "schedule": ""
     },
     {
@@ -320,15 +320,15 @@
       "table": "dart_event",
       "label": "공시이벤트",
       "tr": "DART",
-      "rows": 3420,
-      "codes": 1053,
+      "rows": 3471,
+      "codes": 1065,
       "target": 2363,
       "first": "2026-08-24",
-      "last": "2026-12-18",
+      "last": "2026-12-21",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-18 · 3,420행",
+      "fmt": "최신 12-21 · 3,471행",
       "schedule": ""
     }
   ]
