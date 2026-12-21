@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 15:35:04",
+  "updated": "2026-12-21 15:40:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 3628,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -21,8 +21,8 @@
       "last": "2026-12-18",
       "progress_pct": 100,
       "busy": true,
-      "state": "done",
-      "fmt": "2,610/2,363 (100%)",
+      "state": "idle",
+      "fmt": "2,610/2,363 (100%) · 최신 12-18 · 3일 지연",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -36,8 +36,8 @@
       "last": "2026-12-18",
       "progress_pct": 100,
       "busy": true,
-      "state": "done",
-      "fmt": "2,563/2,363 (100%)",
+      "state": "idle",
+      "fmt": "2,563/2,363 (100%) · 최신 12-18 · 3일 지연",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -52,22 +52,22 @@
       "progress_pct": 100,
       "busy": true,
       "state": "idle",
-      "fmt": "2,562/2,363 (100%) · 최신 12-17 · 1일 지연",
+      "fmt": "2,562/2,363 (100%) · 최신 12-17 · 4일 지연",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
       "table": "daily_ohlcv",
       "label": "일봉",
       "tr": "opt10081",
-      "rows": 1296722,
+      "rows": 1296967,
       "codes": 2529,
       "target": 2363,
       "first": "2020-02-20",
-      "last": "2026-12-18",
-      "progress_pct": 0,
+      "last": "2026-12-21",
+      "progress_pct": 12,
       "busy": true,
       "state": "busy",
-      "fmt": "0/2,363 (0%)",
+      "fmt": "274/2,363 (12%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -112,13 +112,13 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 165종목(최대 169일)",
+      "fmt": "미도달 2,480종목(최대 172일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 165,
-        "max_lag": 169,
-        "latest": "2026-12-18",
-        "total": 2485
+        "behind": 2480,
+        "max_lag": 172,
+        "latest": "2026-12-21",
+        "total": 2486
       }
     },
     {
