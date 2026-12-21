@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 18:30:15",
+  "updated": "2026-12-21 18:35:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 3628,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 40
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,480종목(최대 172일)",
+      "fmt": "미도달 2,479종목(최대 172일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2480,
+        "behind": 2479,
         "max_lag": 172,
         "latest": "2026-12-21",
         "total": 2486
@@ -125,22 +125,22 @@
       "table": "news_volume",
       "label": "뉴스량",
       "tr": "뉴스크롤",
-      "rows": 21422,
-      "codes": 617,
+      "rows": 21535,
+      "codes": 619,
       "target": 2363,
       "first": "2025-02-03",
       "last": "2026-12-21",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-21 · 21,422행",
+      "fmt": "최신 12-21 · 21,535행",
       "schedule": ""
     },
     {
       "table": "dart_insider",
       "label": "내부자",
       "tr": "DART",
-      "rows": 42195,
+      "rows": 42202,
       "codes": 2090,
       "target": 2363,
       "first": "2024-07-05",
@@ -148,7 +148,7 @@
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-18 · 42,195행",
+      "fmt": "최신 12-18 · 42,202행",
       "schedule": ""
     },
     {
