@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 00:25:04",
+  "updated": "2026-12-24 00:35:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,242종목(최대 174일)",
+      "fmt": "미도달 2,232종목(최대 174일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2242,
+        "behind": 2232,
         "max_lag": 174,
         "latest": "2026-12-23",
         "total": 2487
