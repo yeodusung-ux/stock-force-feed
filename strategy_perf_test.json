@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 13:30",
+  "updated": "2026-12-23 16:12",
   "v": 1,
   "strategies": {
     "bbdisp": {
@@ -13,7 +13,7 @@
       "cum_ret": 642.0,
       "pf": 999.0,
       "avg_hold_days": 67.7,
-      "open_avg_ret": -30.91,
+      "open_avg_ret": -29.55,
       "closed_stocks": [
         {
           "date": "20261026",
@@ -1100,86 +1100,86 @@
           "code": "017960",
           "name": "한국카본",
           "buy": 15610,
-          "cur": 13430,
-          "ret": -13.97,
-          "days": 40
+          "cur": 13730,
+          "ret": -12.04,
+          "days": 41
         },
         {
           "date": "2026-09-23",
           "code": "029780",
           "name": "삼성카드",
           "buy": 43000,
-          "cur": 44250,
-          "ret": 2.91,
-          "days": 60
+          "cur": 44850,
+          "ret": 4.3,
+          "days": 61
         },
         {
           "date": "2025-07-23",
           "code": "009410",
           "name": "태영건설",
           "buy": 2340,
-          "cur": 1196,
-          "ret": -48.89,
-          "days": 346
+          "cur": 1231,
+          "ret": -47.39,
+          "days": 347
         },
         {
           "date": "2025-07-03",
           "code": "088980",
           "name": "맥쿼리인프라",
           "buy": 11350,
-          "cur": 9590,
-          "ret": -15.51,
-          "days": 360
+          "cur": 9740,
+          "ret": -14.19,
+          "days": 361
         },
         {
           "date": "2023-04-25",
           "code": "017390",
           "name": "서울가스",
           "buy": 229500,
-          "cur": 60000,
-          "ret": -73.86,
-          "days": 891
+          "cur": 60400,
+          "ret": -73.68,
+          "days": 892
         },
         {
           "date": "2023-02-14",
           "code": "095570",
           "name": "AJ네트웍스",
           "buy": 5470,
-          "cur": 4335,
-          "ret": -20.75,
-          "days": 940
+          "cur": 4445,
+          "ret": -18.74,
+          "days": 941
         },
         {
           "date": "2021-08-20",
           "code": "100700",
           "name": "세운메디칼",
           "buy": 4655,
-          "cur": 2500,
-          "ret": -46.29,
-          "days": 1305
+          "cur": 2555,
+          "ret": -45.11,
+          "days": 1306
         }
       ],
       "period": {
         "from": "2020-06-16",
         "to": "2026-10-27"
       },
-      "settings_fp": "f0f40b442df2@2026-12-22",
-      "computed_at": "2026-12-22 16:22",
+      "settings_fp": "f0f40b442df2@2026-12-23",
+      "computed_at": "2026-12-23 16:12",
       "note": "과거 시뮬 · 신호 다음 거래일 시가(분봉 있으면 09:01) 진입 · ⚡ = Test 설정 · 손절 없음 — 미청산은 마지막 종가 평가로 따로 · 시총·재무 = 현재 값",
       "stats": {
         "min_partial": 757,
-        "min_day": 35849,
-        "mcap": 1238,
-        "not_first": 1359,
+        "min_day": 35829,
+        "mcap": 1236,
+        "not_first": 1361,
         "open_end": 89,
         "cooldown": 202,
-        "illiquid": 567,
-        "no_atr": 1336,
+        "illiquid": 568,
+        "no_atr": 1339,
         "split": 2,
         "min_unit": 74,
-        "cap_positions": 768
+        "cap_positions": 766
       },
-      "until": "2026-12-22",
+      "until": "2026-12-23",
       "stale": false,
       "computing": false,
       "cond_test": {
@@ -1318,14 +1318,58 @@
       "key": "bbbreak",
       "name": "📈 과매수 돌파",
       "available": true,
-      "n": 1171,
+      "n": 1177,
       "open": 0,
       "win_rate": 89.8,
-      "avg_ret": 2.5,
-      "cum_ret": 2925.6,
-      "pf": 2.53,
+      "avg_ret": 2.49,
+      "cum_ret": 2935.9,
+      "pf": 2.54,
       "avg_hold_days": 2.5,
       "closed_stocks": [
+        {
+          "date": "20261223",
+          "entry_date": "20261223",
+          "code": "060980",
+          "name": "HL홀딩스",
+          "buy": 38200,
+          "sell": 39200,
+          "ret": 2.38,
+          "reason": "giveback",
+          "days": 0
+        },
+        {
+          "date": "20261223",
+          "entry_date": "20261223",
+          "code": "007700",
+          "name": "F&F홀딩스",
+          "buy": 20250,
+          "sell": 21370,
+          "ret": 5.29,
+          "reason": "giveback",
+          "days": 0
+        },
+        {
+          "date": "20261223",
+          "entry_date": "20261223",
+          "code": "006120",
+          "name": "SK디스커버리",
+          "buy": 75500,
+          "sell": 77900,
+          "ret": 2.94,
+          "reason": "giveback",
+          "days": 0
+        },
+        {
+          "date": "20261223",
+          "entry_date": "20261222",
+          "code": "012330",
+          "name": "현대모비스",
+          "buy": 449000,
+          "sell": 453490,
+          "ret": 0.77,
+          "reason": "be",
+          "days": 1
+        },
         {
           "date": "20261222",
           "entry_date": "20261222",
@@ -1340,12 +1384,23 @@
         {
           "date": "20261222",
           "entry_date": "20261222",
-          "code": "010640",
-          "name": "진양폴리",
-          "buy": 6200,
-          "sell": 6576,
-          "ret": 5.82,
+          "code": "023590",
+          "name": "다우기술",
+          "buy": 39550,
+          "sell": 40950,
+          "ret": 3.3,
           "reason": "giveback",
+          "days": 0
+        },
+        {
+          "date": "20261222",
+          "entry_date": "20261222",
+          "code": "007340",
+          "name": "DN오토모티브",
+          "buy": 48500,
+          "sell": 48985,
+          "ret": 0.77,
+          "reason": "be",
           "days": 0
         },
         {
@@ -1376,8 +1431,8 @@
           "code": "025320",
           "name": "시노펙스",
           "buy": 3755,
-          "sell": 3320,
-          "ret": -11.79,
+          "sell": 3315,
+          "ret": -11.92,
           "reason": "hold",
           "days": 15
         },
@@ -2392,6 +2447,17 @@
           "ret": -15.18,
           "reason": "hold",
           "days": 15
+        },
+        {
+          "date": "20261026",
+          "entry_date": "20261026",
+          "code": "126340",
+          "name": "비나텍",
+          "buy": 111500,
+          "sell": 112615,
+          "ret": 0.77,
+          "reason": "be",
+          "days": 0
         },
         {
           "date": "20261023",
@@ -4559,99 +4625,33 @@
           "ret": 2.51,
           "reason": "giveback",
           "days": 0
-        },
-        {
-          "date": "20260616",
-          "entry_date": "20260615",
-          "code": "281820",
-          "name": "케이씨텍",
-          "buy": 87900,
-          "sell": 96300,
-          "ret": 9.31,
-          "reason": "giveback",
-          "days": 1
-        },
-        {
-          "date": "20260616",
-          "entry_date": "20260615",
-          "code": "279570",
-          "name": "케이뱅크",
-          "buy": 6620,
-          "sell": 6948,
-          "ret": 4.71,
-          "reason": "giveback",
-          "days": 1
-        },
-        {
-          "date": "20260612",
-          "entry_date": "20260612",
-          "code": "084370",
-          "name": "유진테크",
-          "buy": 187200,
-          "sell": 198640,
-          "ret": 5.87,
-          "reason": "giveback",
-          "days": 0
-        },
-        {
-          "date": "20260612",
-          "entry_date": "20260612",
-          "code": "023530",
-          "name": "롯데쇼핑",
-          "buy": 201500,
-          "sell": 205100,
-          "ret": 1.56,
-          "reason": "giveback",
-          "days": 0
-        },
-        {
-          "date": "20260610",
-          "entry_date": "20260610",
-          "code": "160980",
-          "name": "싸이맥스",
-          "buy": 43250,
-          "sell": 44330,
-          "ret": 2.26,
-          "reason": "giveback",
-          "days": 0
-        },
-        {
-          "date": "20260610",
-          "entry_date": "20260610",
-          "code": "095610",
-          "name": "테스",
-          "buy": 159500,
-          "sell": 183180,
-          "ret": 14.59,
-          "reason": "giveback",
-          "days": 0
         }
       ],
       "open_stocks": [],
       "period": {
         "from": "2020-05-26",
-        "to": "2026-12-22"
+        "to": "2026-12-23"
       },
-      "settings_fp": "c08bacf5143d@2026-12-22",
-      "computed_at": "2026-12-22 16:22",
+      "settings_fp": "c08bacf5143d@2026-12-23",
+      "computed_at": "2026-12-23 16:12",
       "note": "과거 시뮬(엔진 시드와 같은 판정, 실시간 경계 없음) · 수수료·세금 차감 · 시간 손절 전 미청산은 싣지 않음 · 시총·재무 = 현재 값",
       "stats": {
-        "fin": 300,
-        "mcap": 1238,
-        "illiquid": 721,
-        "wick": 1300,
-        "not_first": 8477,
-        "bandwidth": 1018,
-        "min_day": 4777,
-        "cooldown": 1031,
-        "open_end": 22,
+        "fin": 302,
+        "mcap": 1236,
+        "illiquid": 725,
+        "wick": 1299,
+        "not_first": 8484,
+        "bandwidth": 1016,
+        "min_day": 4786,
+        "cooldown": 1032,
+        "open_end": 18,
         "min_partial": 37,
         "no_atr": 876,
-        "split": 20,
+        "split": 19,
         "gap": 198,
-        "cap_positions": 1244
+        "cap_positions": 1249
       },
-      "until": "2026-12-22",
+      "until": "2026-12-23",
       "stale": false,
       "computing": false,
       "cond_test": {
@@ -4797,7 +4797,7 @@
       "cum_ret": 1051.5,
       "pf": 999.0,
       "avg_hold_days": 21.2,
-      "open_avg_ret": -9.09,
+      "open_avg_ret": -9.33,
       "closed_stocks": [
         {
           "date": "20261222",
@@ -6346,48 +6346,48 @@
           "code": "163730",
           "name": "핑거",
           "buy": 10060,
-          "cur": 10120,
-          "ret": 0.6,
-          "days": 0
+          "cur": 9790,
+          "ret": -2.68,
+          "days": 1
         },
         {
           "date": "2026-08-31",
           "code": "018290",
           "name": "브이티",
           "buy": 13850,
-          "cur": 11790,
-          "ret": -14.87,
-          "days": 77
+          "cur": 11960,
+          "ret": -13.65,
+          "days": 78
         },
         {
           "date": "2026-05-08",
           "code": "002150",
           "name": "도화엔지니어링",
           "buy": 5863,
-          "cur": 5100,
-          "ret": -13.01,
-          "days": 154
+          "cur": 5180,
+          "ret": -11.65,
+          "days": 155
         }
       ],
       "period": {
         "from": "2020-06-23",
         "to": "2026-12-22"
       },
-      "settings_fp": "767213065961@2026-12-22",
-      "computed_at": "2026-12-22 16:22",
+      "settings_fp": "767213065961@2026-12-23",
+      "computed_at": "2026-12-23 16:12",
       "note": "과거 시뮬 · 신호(스토캐스틱 골든크로스·이평·거래량) 다음 거래일 시가(분봉 있으면 09:01) 진입 · 청산 = 지금 자동매매 설정(물타기·⚡·트레일링·마지노선, 과매도 게이트는 전일 일봉) · 수익률 = 총매도÷총매수 · 미청산은 평단 대비 마지막 종가로 따로 · 시총·재무 = 현재 값",
       "stats": {
-        "mcap": 1238,
+        "mcap": 1236,
         "min_partial": 242,
         "min_day": 13149,
         "open_end": 5,
         "illiquid": 22,
-        "fin": 277,
+        "fin": 279,
         "cooldown": 2,
         "split": 2,
         "cap_positions": 66
       },
-      "until": "2026-12-22",
+      "until": "2026-12-23",
       "stale": false,
       "computing": false,
       "cond_test": {
@@ -6546,7 +6546,7 @@
       "cum_ret": 79.7,
       "pf": 1.34,
       "avg_hold_days": 32.6,
-      "open_avg_ret": -1.5,
+      "open_avg_ret": -2.92,
       "closed_stocks": [
         {
           "date": "20261221",
@@ -6995,26 +6995,26 @@
           "code": "008040",
           "name": "사조동아원",
           "buy": 6820,
-          "cur": 6460,
-          "ret": -5.28,
-          "days": 10
+          "cur": 6330,
+          "ret": -7.18,
+          "days": 11
         },
         {
           "date": "2026-11-16",
           "code": "009320",
           "name": "아진전자부품",
           "buy": 962,
-          "cur": 984,
-          "ret": 2.29,
-          "days": 26
+          "cur": 975,
+          "ret": 1.35,
+          "days": 27
         }
       ],
       "period": {
         "from": "2023-06-16",
         "to": "2026-12-08"
       },
-      "settings_fp": "25eefe4fbc25@2026-12-22@lab129-2026-07-15",
-      "computed_at": "2026-12-22 16:22",
+      "settings_fp": "25eefe4fbc25@2026-12-23@lab129-2026-07-15",
+      "computed_at": "2026-12-23 16:12",
       "note": "진입 = 세력분석 랩 스냅샷 이벤트(이격 ≤ 0 · 순매수 ≥ Test 금액) + 랩 이후 실시간 진입 · 청산 = 일봉 종가로 익절·손절·최대보유 · 랭킹 재계산·신규포착 일수는 미반영(랩 이벤트는 순매수 20억 이상으로 뽑힌 것) · 시총 = 현재 값",
       "stats": {
         "disp": 51,
@@ -7023,7 +7023,7 @@
         "mcap": 0,
         "overlap": 2
       },
-      "until": "2026-12-22",
+      "until": "2026-12-23",
       "stale": false,
       "computing": false,
       "cond_test": {
@@ -7327,14 +7327,14 @@
         "from": "2025-05-02",
         "to": "2026-11-06"
       },
-      "settings_fp": "388951ad0ad6@2026-12-22",
-      "computed_at": "2026-12-22 16:22",
+      "settings_fp": "388951ad0ad6@2026-12-23",
+      "computed_at": "2026-12-23 16:12",
       "note": "daily_ohlcv 전 기간 · 당일 시가 매수 → 당일 종가 매도 · 시총 = 현재 값",
       "stats": {
         "match": 29,
         "scope": 7
       },
-      "until": "2026-12-22",
+      "until": "2026-12-23",
       "stale": false,
       "computing": false,
       "cond_test": {
