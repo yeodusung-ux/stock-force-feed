@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 18:30:06",
+  "updated": "2026-12-23 18:35:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -14,7 +14,7 @@
       "table": "flow_investor",
       "label": "투자자",
       "tr": "opt10059",
-      "rows": 31454761,
+      "rows": 31462106,
       "codes": 2613,
       "target": 2363,
       "first": "2022-09-07",
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 114016420,
+      "rows": 114016834,
       "codes": 2487,
       "target": 2363,
       "first": "2023-03-24",
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,481종목(최대 174일)",
+      "fmt": "미도달 2,480종목(최대 174일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2481,
+        "behind": 2480,
         "max_lag": 174,
         "latest": "2026-12-23",
         "total": 2487
@@ -125,7 +125,7 @@
       "table": "news_volume",
       "label": "뉴스량",
       "tr": "뉴스크롤",
-      "rows": 21768,
+      "rows": 22915,
       "codes": 622,
       "target": 2363,
       "first": "2025-02-03",
@@ -133,22 +133,22 @@
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-23 · 21,768행",
+      "fmt": "최신 12-23 · 22,915행",
       "schedule": ""
     },
     {
       "table": "dart_insider",
       "label": "내부자",
       "tr": "DART",
-      "rows": 42256,
+      "rows": 42286,
       "codes": 2091,
       "target": 2363,
       "first": "2024-07-05",
-      "last": "2026-12-22",
+      "last": "2026-12-23",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-22 · 42,256행",
+      "fmt": "최신 12-23 · 42,286행",
       "schedule": ""
     },
     {
