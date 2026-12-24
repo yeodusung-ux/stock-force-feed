@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 09:25:04",
+  "updated": "2026-12-24 09:35:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -189,11 +189,11 @@
       "codes": 4412,
       "target": 2363,
       "first": "2026-06-29",
-      "last": "2026-12-23",
-      "progress_pct": null,
-      "busy": true,
-      "state": "busy",
-      "fmt": "",
+      "last": "2026-12-24",
+      "progress_pct": 100,
+      "busy": false,
+      "state": "done",
+      "fmt": "4,412/2,363 (100%)",
       "schedule": "10분 자동(장중·장후)"
     },
     {
