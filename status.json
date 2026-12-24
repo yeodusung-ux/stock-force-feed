@@ -1,10 +1,10 @@
 {
- "ts": 1798075134,
- "ts_str": "2026-12-24 10:18:54",
+ "ts": 1798075435,
+ "ts_str": "2026-12-24 10:23:55",
  "kiwoom_alive": true,
  "kiwoom_connected": true,
  "trading": true,
- "last_real": 1798075114.5316384,
+ "last_real": 1798075414.5347,
  "collect_auto_on": true,
  "collect_sched": "17:00",
  "collect_done_today": false,
@@ -16,15 +16,15 @@
  "programs": {
   "main": {
    "alive": true,
-   "age": 20
+   "age": 21
   },
   "strategy": {
    "alive": true,
-   "age": 26
+   "age": 27
   },
   "analyzer": {
    "alive": true,
-   "age": 30
+   "age": 1
   },
   "watchdog": {
    "alive": true,
