@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-24 07:00",
-  "count": 0,
-  "orders": [],
+  "updated": "2026-12-24 15:08",
+  "count": 1,
+  "orders": [
+    {
+      "code": "078930",
+      "name": "GS",
+      "side": "매수",
+      "qty": 11,
+      "left": 11,
+      "price": 72300,
+      "time": "150805",
+      "orderNo": "0024532",
+      "current": 72400
+    }
+  ],
   "primary_account": "3699285811",
   "accounts": {
     "5101152910": [],
