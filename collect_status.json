@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 15:40:06",
+  "updated": "2026-12-25 15:45:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 19996,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 32
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -64,10 +64,10 @@
       "target": 2363,
       "first": "2020-02-20",
       "last": "2026-12-24",
-      "progress_pct": 12,
+      "progress_pct": 23,
       "busy": true,
       "state": "busy",
-      "fmt": "276/2,363 (12%)",
+      "fmt": "555/2,363 (23%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 114257609,
+      "rows": 114258907,
       "codes": 2487,
       "target": 2363,
       "first": "2023-03-24",
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 1,698종목(최대 175일)",
+      "fmt": "미도달 1,693종목(최대 175일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 1698,
+        "behind": 1693,
         "max_lag": 175,
         "latest": "2026-12-24",
         "total": 2487
