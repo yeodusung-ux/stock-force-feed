@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 07:00",
-  "count": 2389,
+  "updated": "2026-12-25 09:10",
+  "count": 2392,
   "marks": {
     "026910": [
       {
@@ -15530,6 +15530,17 @@
         "strategy": "장중",
         "entry_time": "09:36:24",
         "exit_time": "11:55:33"
+      },
+      {
+        "entry": "2026-12-25",
+        "entry_price": 4260,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:00:30"
       }
     ],
     "129920": [
@@ -26254,6 +26265,32 @@
         "strategy": "장중",
         "entry_time": "09:54:28",
         "exit_time": "10:22:04"
+      }
+    ],
+    "002870": [
+      {
+        "entry": "2026-12-25",
+        "entry_price": 1314,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:00:27"
+      }
+    ],
+    "321260": [
+      {
+        "entry": "2026-12-25",
+        "entry_price": 1509,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:00:28"
       }
     ]
   }
