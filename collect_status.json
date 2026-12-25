@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 18:30:05",
+  "updated": "2026-12-25 18:35:08",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 19996,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 27
+    "heartbeat_age_sec": 34
   },
   "collections": [
     {
@@ -125,15 +125,15 @@
       "table": "news_volume",
       "label": "뉴스량",
       "tr": "뉴스크롤",
-      "rows": 23083,
-      "codes": 624,
+      "rows": 23161,
+      "codes": 625,
       "target": 2363,
       "first": "2025-02-03",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-24 · 23,083행",
+      "fmt": "최신 12-25 · 23,161행",
       "schedule": ""
     },
     {
