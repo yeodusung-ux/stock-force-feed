@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 15:20",
+  "updated": "2026-12-25 15:30",
   "count": 2392,
   "marks": {
     "026910": [
@@ -15534,13 +15534,14 @@
       {
         "entry": "2026-12-25",
         "entry_price": 4260,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-25",
+        "exit_price": 4260,
+        "ret": 0.0,
+        "reason": "eod",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:00:30"
+        "entry_time": "09:00:30",
+        "exit_time": "15:25:07"
       }
     ],
     "129920": [
@@ -26271,26 +26272,28 @@
       {
         "entry": "2026-12-25",
         "entry_price": 1314,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-25",
+        "exit_price": 1314,
+        "ret": 0.0,
+        "reason": "eod",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:00:27"
+        "entry_time": "09:00:27",
+        "exit_time": "15:25:05"
       }
     ],
     "321260": [
       {
         "entry": "2026-12-25",
         "entry_price": 1509,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-25",
+        "exit_price": 1509,
+        "ret": 0.0,
+        "reason": "eod",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:00:28"
+        "entry_time": "09:00:28",
+        "exit_time": "15:25:06"
       }
     ]
   }
