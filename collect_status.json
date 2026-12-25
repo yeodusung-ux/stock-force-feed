@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 17:00:06",
+  "updated": "2026-12-25 17:05:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 19996,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 32
+    "heartbeat_age_sec": 31
   },
   "collections": [
     {
@@ -21,38 +21,38 @@
       "last": "2026-12-24",
       "progress_pct": 100,
       "busy": true,
-      "state": "done",
-      "fmt": "2,615/2,363 (100%)",
+      "state": "idle",
+      "fmt": "2,615/2,363 (100%) · 최신 12-24 · 1일 지연",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
       "table": "flow_broker",
       "label": "주요거래원",
       "tr": "opt10040",
-      "rows": 2069624,
+      "rows": 2070638,
       "codes": 2567,
       "target": 2363,
       "first": "2026-06-24",
-      "last": "2026-12-24",
-      "progress_pct": 100,
+      "last": "2026-12-25",
+      "progress_pct": 9,
       "busy": true,
-      "state": "done",
-      "fmt": "2,567/2,363 (100%)",
+      "state": "busy",
+      "fmt": "210/2,363 (9%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
       "table": "flow_credit",
       "label": "신용",
       "tr": "opt10013",
-      "rows": 551853,
+      "rows": 551933,
       "codes": 2567,
       "target": 2363,
       "first": "2026-01-26",
       "last": "2026-12-24",
-      "progress_pct": 98,
+      "progress_pct": 100,
       "busy": true,
-      "state": "busy",
-      "fmt": "2,323/2,363 (98%)",
+      "state": "done",
+      "fmt": "오늘완료",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -74,8 +74,8 @@
       "table": "match",
       "label": "매칭",
       "tr": "파생",
-      "rows": 119219,
-      "codes": 2522,
+      "rows": 119707,
+      "codes": 2523,
       "target": 2363,
       "first": "2026-04-15",
       "last": "2026-12-24",
@@ -290,7 +290,7 @@
       "table": "collect_log",
       "label": "수집커서",
       "tr": "파생",
-      "rows": 349,
+      "rows": 350,
       "codes": 0,
       "target": 2363,
       "first": "",
@@ -298,7 +298,7 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "349행",
+      "fmt": "350행",
       "schedule": "자동(수집 진행에 따라)"
     },
     {
