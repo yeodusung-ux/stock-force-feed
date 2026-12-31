@@ -1,27 +1,27 @@
 {
-  "updated": "2027-01-01 03:06:52",
+  "updated": "2027-01-01 07:00:30",
   "flags": {},
   "accounts": {
     "5101152910": {
       "bbdisp": {
-        "add_buy": true,
-        "enabled": true
+        "enabled": true,
+        "add_buy": true
       },
       "force_gate": {
-        "add_buy": true,
-        "enabled": true
+        "enabled": true,
+        "add_buy": true
       },
       "bbbreak": {
-        "add_buy": true,
-        "enabled": false
+        "enabled": false,
+        "add_buy": true
       },
       "stochgc": {
-        "add_buy": true,
-        "enabled": true
+        "enabled": true,
+        "add_buy": true
       },
       "morning": {
-        "add_buy": true,
-        "enabled": false
+        "enabled": false,
+        "add_buy": true
       }
     },
     "5931460210": {},
