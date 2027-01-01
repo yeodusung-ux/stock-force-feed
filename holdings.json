@@ -388,7 +388,425 @@
   ],
   "primary_account": "3699285811",
   "accounts": {
-    "5101152910": [],
+    "5101152910": [
+      {
+        "code": "000270",
+        "name": "기아",
+        "shares": 2,
+        "avgPrice": 97600,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 6800,
+        "plan": {
+          "water": 83000,
+          "waterQty": 2
+        }
+      },
+      {
+        "code": "000810",
+        "name": "삼성화재",
+        "shares": 1,
+        "avgPrice": 570000,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 19500
+      },
+      {
+        "code": "001720",
+        "name": "신영증권",
+        "shares": 1,
+        "avgPrice": 138500,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 5000,
+        "plan": {
+          "water": 113100,
+          "waterQty": 1
+        }
+      },
+      {
+        "code": "002900",
+        "name": "TYM",
+        "shares": 27,
+        "avgPrice": 7330,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 290,
+        "plan": {
+          "trailArm": 8800,
+          "trailQty": 27,
+          "trailExitFlag": 1,
+          "fastArm": 7700
+        }
+      },
+      {
+        "code": "003690",
+        "name": "코리안리",
+        "shares": 16,
+        "avgPrice": 12260,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 570,
+        "plan": {
+          "water": 10700,
+          "waterQty": 18
+        }
+      },
+      {
+        "code": "005830",
+        "name": "DB손해보험",
+        "shares": 1,
+        "avgPrice": 168300,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 7600,
+        "plan": {
+          "water": 141400,
+          "waterQty": 1
+        }
+      },
+      {
+        "code": "005940",
+        "name": "NH투자증권",
+        "shares": 7,
+        "avgPrice": 25600,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1300,
+        "plan": {
+          "water": 21650,
+          "waterQty": 8
+        }
+      },
+      {
+        "code": "007340",
+        "name": "DN오토모티브",
+        "shares": 4,
+        "avgPrice": 49650,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1000,
+        "plan": {
+          "water": 39900,
+          "waterQty": 4
+        }
+      },
+      {
+        "code": "011930",
+        "name": "신성이엔지",
+        "shares": 17,
+        "avgPrice": 11420,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "plan": {
+          "water": 8660,
+          "waterQty": 22
+        }
+      },
+      {
+        "code": "016360",
+        "name": "삼성증권",
+        "shares": 2,
+        "avgPrice": 81000,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 4000,
+        "plan": {
+          "water": 69100,
+          "waterQty": 2
+        }
+      },
+      {
+        "code": "017670",
+        "name": "SK텔레콤",
+        "shares": 2,
+        "avgPrice": 75100,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1660,
+        "plan": {
+          "water": 63100,
+          "waterQty": 2
+        }
+      },
+      {
+        "code": "017800",
+        "name": "현대엘리베이터",
+        "shares": 2,
+        "avgPrice": 71700,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 14010,
+        "plan": {
+          "water": 62700,
+          "waterQty": 2
+        }
+      },
+      {
+        "code": "024110",
+        "name": "기업은행",
+        "shares": 10,
+        "avgPrice": 18930,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1048,
+        "plan": {
+          "water": 17000,
+          "waterQty": 11
+        }
+      },
+      {
+        "code": "029780",
+        "name": "삼성카드",
+        "shares": 4,
+        "avgPrice": 42000,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 2800,
+        "plan": {
+          "water": 37500,
+          "waterQty": 4
+        }
+      },
+      {
+        "code": "030000",
+        "name": "제일기획",
+        "shares": 10,
+        "avgPrice": 19200,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1230,
+        "plan": {
+          "water": 16690,
+          "waterQty": 11
+        }
+      },
+      {
+        "code": "030200",
+        "name": "KT",
+        "shares": 4,
+        "avgPrice": 45200,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 2400,
+        "plan": {
+          "water": 40500,
+          "waterQty": 4
+        }
+      },
+      {
+        "code": "032640",
+        "name": "LG유플러스",
+        "shares": 22,
+        "avgPrice": 15735,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 660,
+        "plan": {
+          "trailArm": 17310,
+          "trailQty": 22,
+          "trailExitFlag": 1,
+          "fastArm": 16530
+        }
+      },
+      {
+        "code": "033780",
+        "name": "KT&G",
+        "shares": 1,
+        "avgPrice": 167800,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 6000,
+        "plan": {
+          "water": 151000,
+          "waterQty": 1
+        }
+      },
+      {
+        "code": "035250",
+        "name": "강원랜드",
+        "shares": 14,
+        "avgPrice": 13770,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 950,
+        "plan": {
+          "water": 12390,
+          "waterQty": 15
+        }
+      },
+      {
+        "code": "039490",
+        "name": "키움증권",
+        "shares": 1,
+        "avgPrice": 246000,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 11500,
+        "plan": {
+          "water": 189100,
+          "waterQty": 1
+        }
+      },
+      {
+        "code": "042520",
+        "name": "한스바이오메드",
+        "shares": 15,
+        "avgPrice": 12970,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "plan": {
+          "water": 9070,
+          "waterQty": 21
+        }
+      },
+      {
+        "code": "055550",
+        "name": "신한지주",
+        "shares": 2,
+        "avgPrice": 83400,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 2590,
+        "plan": {
+          "water": 71200,
+          "waterQty": 2
+        }
+      },
+      {
+        "code": "078930",
+        "name": "GS",
+        "shares": 8,
+        "avgPrice": 74075,
+        "buyLevel": 2,
+        "maxLevel": 10,
+        "dps": 3000,
+        "plan": {
+          "water": 56300,
+          "waterQty": 7,
+          "trailArm": 88900,
+          "trailQty": 3
+        }
+      },
+      {
+        "code": "079940",
+        "name": "가비아",
+        "shares": 4,
+        "avgPrice": 49150,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 100,
+        "plan": {
+          "water": 44200,
+          "waterQty": 4
+        }
+      },
+      {
+        "code": "086790",
+        "name": "하나금융지주",
+        "shares": 2,
+        "avgPrice": 111400,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 4105,
+        "plan": {
+          "water": 95100,
+          "waterQty": 2
+        }
+      },
+      {
+        "code": "138930",
+        "name": "BNK금융지주",
+        "shares": 15,
+        "avgPrice": 13243,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 735,
+        "plan": {
+          "water": 11440,
+          "waterQty": 17
+        }
+      },
+      {
+        "code": "139130",
+        "name": "iM금융지주",
+        "shares": 12,
+        "avgPrice": 15880,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 700,
+        "plan": {
+          "water": 13590,
+          "waterQty": 14
+        }
+      },
+      {
+        "code": "163730",
+        "name": "핑거",
+        "shares": 20,
+        "avgPrice": 9975,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 100,
+        "plan": {
+          "water": 7090,
+          "waterQty": 28
+        }
+      },
+      {
+        "code": "175330",
+        "name": "JB금융지주",
+        "shares": 17,
+        "avgPrice": 22485,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1140,
+        "plan": {
+          "water": 18780,
+          "waterQty": 20
+        }
+      },
+      {
+        "code": "300720",
+        "name": "한일시멘트",
+        "shares": 12,
+        "avgPrice": 15590,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1000,
+        "plan": {
+          "water": 13430,
+          "waterQty": 13
+        }
+      },
+      {
+        "code": "316140",
+        "name": "우리금융지주",
+        "shares": 12,
+        "avgPrice": 29825,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1360,
+        "plan": {
+          "water": 25950,
+          "waterQty": 13
+        }
+      },
+      {
+        "code": "486510",
+        "name": "글로벌테크놀로지",
+        "shares": 40,
+        "avgPrice": 4950,
+        "buyLevel": 2,
+        "maxLevel": 10,
+        "plan": {
+          "water": 3465,
+          "waterQty": 57,
+          "trailArm": 5940,
+          "trailQty": 19
+        }
+      }
+    ],
     "5931460210": [],
     "6070547210": [],
     "6138743810": []
