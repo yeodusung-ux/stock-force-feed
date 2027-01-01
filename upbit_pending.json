@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 07:44:35",
+ "updated": "2027-01-02 08:17:30",
  "count": 0,
  "orders": [],
  "bot_orders": [
@@ -23,21 +23,12 @@
   },
   {
    "market": "KRW-ETH",
-   "side": "ask",
-   "ord_type": "limit",
-   "price": 2520000.0,
-   "volume": 0.079,
-   "remaining": 0.079,
-   "created_at": "2027-01-01T23:15:46+09:00"
-  },
-  {
-   "market": "KRW-ETH",
    "side": "bid",
    "ord_type": "limit",
-   "price": 2101000.0,
-   "volume": 0.095,
-   "remaining": 0.095,
-   "created_at": "2027-01-01T23:15:46+09:00"
+   "price": 2081000.0,
+   "volume": 0.096,
+   "remaining": 0.096,
+   "created_at": "2027-01-02T08:17:09+09:00"
   },
   {
    "market": "KRW-USDC",
@@ -70,19 +61,19 @@
    "market": "KRW-XRP",
    "side": "ask",
    "ord_type": "limit",
-   "price": 1377.0,
-   "volume": 145.24,
-   "remaining": 145.24,
-   "created_at": "2027-01-02T06:19:05+09:00"
+   "price": 1366.0,
+   "volume": 146.41,
+   "remaining": 146.41,
+   "created_at": "2027-01-02T08:17:01+09:00"
   },
   {
    "market": "KRW-XRP",
    "side": "bid",
    "ord_type": "limit",
-   "price": 990.0,
-   "volume": 202.02,
-   "remaining": 202.02,
-   "created_at": "2027-01-02T06:19:05+09:00"
+   "price": 980.0,
+   "volume": 204.08,
+   "remaining": 204.08,
+   "created_at": "2027-01-02T08:17:00+09:00"
   }
  ],
  "bot_stale": []
