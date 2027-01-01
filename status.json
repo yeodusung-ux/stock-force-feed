@@ -1,7 +1,7 @@
 {
- "ts": 1798840745,
- "ts_str": "2027-01-02 06:59:05",
- "kiwoom_alive": false,
+ "ts": 1798841046,
+ "ts_str": "2027-01-02 07:04:06",
+ "kiwoom_alive": true,
  "kiwoom_connected": true,
  "trading": true,
  "last_real": 0.0,
@@ -15,16 +15,16 @@
  "active_window": "07-04",
  "programs": {
   "main": {
-   "alive": false,
-   "age": 10773
+   "alive": true,
+   "age": 1
   },
   "strategy": {
    "alive": true,
-   "age": 2
+   "age": 3
   },
   "analyzer": {
    "alive": true,
-   "age": 6
+   "age": 7
   },
   "watchdog": {
    "alive": true,
