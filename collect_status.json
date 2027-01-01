@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 17:55:32",
+  "updated": "2027-01-01 18:00:38",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 26532,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 30
+    "heartbeat_age_sec": 36
   },
   "collections": [
     {
@@ -19,10 +19,10 @@
       "target": 2358,
       "first": "2022-09-07",
       "last": "2026-12-30",
-      "progress_pct": 19,
+      "progress_pct": 28,
       "busy": true,
       "state": "busy",
-      "fmt": "446/2,358 (19%)",
+      "fmt": "663/2,358 (28%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 114701568,
+      "rows": 114701574,
       "codes": 2487,
       "target": 2358,
       "first": "2023-03-24",
