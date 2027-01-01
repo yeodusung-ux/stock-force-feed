@@ -1655,8 +1655,8 @@
   "accounts": {
     "5101152910": {
       "updated": "2027-01-01 12:40",
-      "todayRealized": null,
-      "weekRealized": null,
+      "todayRealized": 0,
+      "weekRealized": 13604,
       "realizedSeries": [
         {
           "d": "2021-10-29",
@@ -2067,15 +2067,15 @@
           "v": 23895
         }
       ],
-      "totalBuying": 0,
-      "totalValue": 0,
-      "totalProfit": 0,
-      "profitRate": null,
-      "deposit": 0,
-      "balanceAsset": 0,
-      "monthRealized": null,
+      "totalBuying": 7263750,
+      "totalValue": 7294130,
+      "totalProfit": 14020,
+      "profitRate": 0.19,
+      "deposit": 2779181,
+      "balanceAsset": 10057821,
+      "monthRealized": 0,
       "yearRealized": null,
-      "cumRealized": null,
+      "cumRealized": 379534,
       "yearDividend": 0,
       "dividendYear": 2027
     },
