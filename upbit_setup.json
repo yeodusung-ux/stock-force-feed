@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28 10:38",
- "auto_trade_enabled": true,
- "auto_trade_saved": true,
+ "updated": "2027-01-01 16:48",
+ "auto_trade_enabled": false,
+ "auto_trade_saved": false,
  "emergency_stop": false,
  "emergency_active": false,
  "global": {
@@ -15,7 +15,7 @@
   "trim_multiplier": 2.0,
   "trim_sell_fraction": 0.5,
   "trim_profit_threshold": 0.5,
-  "auto_start_trading": true
+  "auto_start_trading": false
  },
  "coins": {
   "KRW-USDT": {
