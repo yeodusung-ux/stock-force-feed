@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 22:37:44",
+ "updated": "2027-01-01 23:16:05",
  "count": 0,
  "orders": [],
  "bot_orders": [
@@ -22,13 +22,40 @@
    "created_at": "2026-11-21T13:06:09+09:00"
   },
   {
+   "market": "KRW-USDT",
+   "side": "ask",
+   "ord_type": "limit",
+   "price": 1354.0,
+   "volume": 1058.2,
+   "remaining": 1058.2,
+   "created_at": "2027-01-01T23:15:50+09:00"
+  },
+  {
+   "market": "KRW-USDT",
+   "side": "bid",
+   "ord_type": "limit",
+   "price": 1346.0,
+   "volume": 573.13,
+   "remaining": 573.13,
+   "created_at": "2027-01-01T23:15:50+09:00"
+  },
+  {
    "market": "KRW-XRP",
    "side": "ask",
    "ord_type": "limit",
-   "price": 1394.0,
-   "volume": 143.47,
-   "remaining": 143.47,
-   "created_at": "2026-11-21T15:15:48+09:00"
+   "price": 1389.0,
+   "volume": 143.99,
+   "remaining": 143.99,
+   "created_at": "2027-01-01T23:15:46+09:00"
+  },
+  {
+   "market": "KRW-XRP",
+   "side": "bid",
+   "ord_type": "limit",
+   "price": 1000.0,
+   "volume": 200.0,
+   "remaining": 200.0,
+   "created_at": "2027-01-01T23:15:46+09:00"
   }
  ],
  "bot_stale": []
