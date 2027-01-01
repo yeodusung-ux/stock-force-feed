@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02 07:39",
+ "updated": "2027-01-02 07:44",
  "holdings": [
   {
    "code": "KRW-BTC",
    "name": "BTC",
-   "shares": 0.20105888,
-   "avgPrice": 86420645.63334535
+   "shares": 0.20572888,
+   "avgPrice": 85915924.1032047
   },
   {
    "code": "KRW-ETH",
@@ -22,7 +22,7 @@
   {
    "code": "KRW-USDT",
    "name": "USDT",
-   "shares": 11220.33703156,
+   "shares": 10165.267031559999,
    "avgPrice": 1366.49055718
   },
   {
@@ -93,16 +93,16 @@
   }
  ],
  "account": {
-  "deposit": 2666587,
-  "monthRealized": 2800,
-  "yearRealized": 2800,
-  "cumRealized": 2153343,
-  "acctMonthRealized": -14656,
-  "acctYearRealized": -14656,
-  "acctCumRealized": 7364145,
+  "deposit": 3798757,
+  "monthRealized": 5587,
+  "yearRealized": 5587,
+  "cumRealized": 2156130,
+  "acctMonthRealized": -25050,
+  "acctYearRealized": -25050,
+  "acctCumRealized": 7353750,
   "acctSince": "2020-11-24",
-  "todayRealized": -14656,
-  "weekRealized": -14656,
+  "todayRealized": -25050,
+  "weekRealized": -25050,
   "realizedSeries": [
    {
     "d": "2025-11-28",
@@ -1186,7 +1186,7 @@
    },
    {
     "d": "2027-01-02",
-    "v": -14656
+    "v": -25050
    }
   ],
   "acctQuality": {
