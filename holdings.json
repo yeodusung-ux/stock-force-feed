@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 12:40",
+  "updated": "2027-01-02 02:45",
   "holdings": [
     {
       "code": "000270",
@@ -487,8 +487,10 @@
         "maxLevel": 10,
         "dps": 1000,
         "plan": {
-          "water": 39900,
-          "waterQty": 4
+          "trailArm": 54700,
+          "trailQty": 4,
+          "trailExitFlag": 1,
+          "fastArm": 52200
         }
       },
       {
