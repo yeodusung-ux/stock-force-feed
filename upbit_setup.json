@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 23:15",
+ "updated": "2027-01-03 00:20",
  "auto_trade_enabled": true,
  "auto_trade_saved": false,
  "emergency_stop": false,
@@ -83,5 +83,9 @@
  ],
  "manual_bot_coins": true,
  "start_hold": false,
- "health": null
+ "health": {
+  "kind": "upbit_order",
+  "since": 1798902597,
+  "msg": "업비트 주문 내기 실패가 10분째 이어집니다 (KRW-XRP 매수)."
+ }
 }
